@@ -1,0 +1,154 @@
+/* Tablets */
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 2em;
+    }
+
+    .hero {
+        padding: 60px 0;
+        min-height: 400px;
+    }
+
+    .hero h2 {
+        font-size: 2em;
+    }
+
+    .hero p {
+        font-size: 1.1em;
+        padding: 0 20px;
+    }
+
+    .servicos-grid {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 0 15px;
+    }
+
+    .form-group {
+        padding: 0 15px;
+    }
+}
+
+/* Smartphones */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .header h1 {
+        font-size: 1.5em;
+    }
+
+    .hero {
+        padding: 40px 0;
+        min-height: 100vh; /* Altura total da tela */
+    }
+
+    .hero h2 {
+        font-size: 1.8em;
+        padding: 0 10px;
+    }
+
+    .hero p {
+        font-size: 1em;
+        padding: 0 15px;
+        margin-bottom: 25px;
+    }
+
+    .cta-button {
+        padding: 12px 20px;
+        font-size: 1em;
+        width: 90%; /* Botão mais largo em mobile */
+        max-width: 300px;
+        margin: 0 auto;
+        display: block;
+    }
+
+    .servicos-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .servico-item {
+        padding: 20px;
+        margin: 0 10px;
+    }
+
+    .servico-item i {
+        font-size: 2em;
+    }
+
+    .servico-item h3 {
+        font-size: 1.2em;
+    }
+
+    .form-group {
+        margin-bottom: 15px;
+    }
+
+    .form-group label {
+        font-size: 0.9em;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 8px;
+        font-size: 1em;
+    }
+
+    .footer {
+        padding: 30px 0;
+    }
+
+    .footer p {
+        font-size: 0.9em;
+    }
+
+    .quem-somos-btn {
+        position: relative;
+        left: auto;
+        top: auto;
+        transform: none;
+        margin-bottom: 15px;
+    }
+
+    .modal-content {
+        margin: 30% auto;
+        width: 90%;
+        padding: 15px;
+    }
+
+    .modal-texto {
+        font-size: 0.9em;
+    }
+}
+
+/* Ajustes para telas muito pequenas */
+@media (max-width: 320px) {
+    .hero h2 {
+        font-size: 1.5em;
+    }
+
+    .hero p {
+        font-size: 0.9em;
+    }
+
+    .cta-button {
+        font-size: 0.9em;
+        padding: 10px 15px;
+    }
+}
+
+/* Ajustes para orientação paisagem em dispositivos móveis */
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero h2 {
+        font-size: 1.6em;
+    }
+
+    .servicos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+} 

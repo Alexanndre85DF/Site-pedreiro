@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Isaías & Nivaldo - Pedreiros profissionais em sua região. Construção, reformas e acabamentos com qualidade e dedicação.">
+    <meta name="keywords" content="pedreiro, construção, reforma, acabamento, obra, construção civil">
+    <title>Isaías & Nivaldo - Pedreiros de Confiança</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://isaiasenivaldopedreiros.netlify.app">
+    <meta property="og:title" content="Isaías & Nivaldo - Pedreiros de Confiança">
+    <meta property="og:description" content="Pedreiros profissionais em sua região. Construção, reformas e acabamentos com qualidade e dedicação.">
+    <meta property="og:image" content="https://isaiasenivaldopedreiros.netlify.app/images/card.jpeg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://isaiasenivaldopedreiros.netlify.app">
+    <meta property="twitter:title" content="Isaías & Nivaldo - Pedreiros de Confiança">
+    <meta property="twitter:description" content="Pedreiros profissionais em sua região. Construção, reformas e acabamentos com qualidade e dedicação.">
+    <meta property="twitter:image" content="https://isaiasenivaldopedreiros.netlify.app/images/card.jpeg">
+</head>
+<body>
+    <header class="header">
+        <div class="quem-somos-btn">
+            <button onclick="abrirModal()" class="btn-header">Quem Somos</button>
+        </div>
+        <div class="container">
+            <h1>Isaías & Nivaldo Associados</h1>
+            <p class="slogan">Construindo com qualidade e dedicação!</p>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Transformamos seu sonho em realidade</h2>
+            <p>Trabalhamos com obras, reformas e construções em diária ou empreita. Qualidade garantida!</p>
+            <a href="#contato" class="cta-button">Peça um orçamento pelo WhatsApp</a>
+        </div>
+    </section>
+
+    <section class="servicos" id="servicos">
+        <div class="container">
+            <h2>Nossos Serviços</h2>
+            <div class="servicos-grid">
+                <div class="servico-item">
+                    <i class="fas fa-hard-hat"></i>
+                    <h3>Construção e reformas</h3>
+                    <p>Construções novas e reformas completas para sua casa ou comércio.</p>
+                </div>
+                <div class="servico-item">
+                    <i class="fas fa-paint-roller"></i>
+                    <h3>Acabamentos</h3>
+                    <p>Acabamentos finos e detalhados para um resultado perfeito.</p>
+                </div>
+                <div class="servico-item">
+                    <i class="fas fa-th"></i>
+                    <h3>Revestimentos</h3>
+                    <p>Instalação de pisos, azulejos e porcelanatos com precisão.</p>
+                </div>
+                <div class="servico-item">
+                    <i class="fas fa-border-all"></i>
+                    <h3>Assentamento de tijolos</h3>
+                    <p>Alvenaria com qualidade e alinhamento perfeito.</p>
+                </div>
+                                
+        </section>
+
+    <section class="contato" id="contato">
+        <div class="container">
+            <h2>Solicite um Orçamento</h2>
+            <form id="form-contato" onsubmit="return enviarWhatsapp(event)">
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+                <div class="form-group">
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone" required>
+                </div>
+                <div class="form-group">
+                    <label for="servico">Descreva o serviço:</label>
+                    <textarea id="servico" name="servico" required></textarea>
+                </div>
+                <button type="submit" class="cta-button">Enviar via WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>"Seu projeto, nossa missão!"</p>
+            <div class="area-atendimento">
+                <p>Atendemos em toda região de Gurupi</p>
+            </div>
+            <div class="contato-info">
+                <p>Entre em contato: (63) 99253-4933</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Quem Somos -->
+    <div id="modal-quem-somos" class="modal">
+        <div class="modal-content">
+            <span class="fechar-modal" onclick="fecharModal()">&times;</span>
+            <h2>Quem Somos</h2>
+            <div class="modal-texto">
+                <p>Somos Isaías e Nivaldo, profissionais da construção civil com décadas de experiência e associados juntos há 4 anos mercado. 
+                Atuamos na região de Gurupi oferecendo serviços de qualidade em construções e reformas.</p>
+                
+                <p>Nossa missão é transformar sonhos em realidade, construindo e reformando com dedicação, 
+                responsabilidade e compromisso com a satisfação de nossos clientes.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html> 
